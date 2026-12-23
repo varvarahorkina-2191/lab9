@@ -29,7 +29,7 @@ $variant = 10;
 
 <main>
 <?php
-// Исходные значения явно заданы в программе, как требуется в задании.
+
 $start_value = -10;
 $encounting = 41;
 $step = 1;
@@ -45,7 +45,7 @@ $loopNames = ['for' => 'for — со счётчиком', 'while' => 'while — 
 $rows = [];
 $error = '';
 
-// Форма позволяет менять исходные значения без редактирования кода.
+
 try {
     $start_value = readNumber('start', $start_value);
     $encounting = readNumber('count', $encounting);
@@ -146,7 +146,7 @@ try {
             <p class="result-count">Получено строк: <?= count($rows) ?></p>
         </div>
         <?php
-        // Конструкция выбора формирует все пять видов вёрстки.
+        // Конструкция выбора формирует виды вёрстки.
         switch ($type) {
             case 'A':
                 foreach ($rows as $i => $row) {
