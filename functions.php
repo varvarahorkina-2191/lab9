@@ -13,12 +13,12 @@ function calculateFunction($x) {
     }
 }
 
-// Ошибка деления на ноль не является числом и не останавливает цикл.
+
 function outsideLimits($value, $minimum, $maximum) {
     return $value !== 'error' && ($value < $minimum || $value >= $maximum);
 }
 
-// Все три цикла делают одно и то же. Отличается способ организации повторений.
+
 function calculateRows($start, $count, $step, $minimum, $maximum, $loop) {
     $rows = [];
     if ($count <= 0) {
