@@ -84,6 +84,7 @@ try {
     $error = $exception->getMessage();
 }
 ?>
+    //отображение мат формул
     <section class="panel" aria-labelledby="formula-heading">
         <h2 id="formula-heading">Функция варианта 10</h2>
         <p class="intro">Номер в списке — 30. Формула выбирается по значению аргумента x.</p>
