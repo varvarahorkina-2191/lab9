@@ -1,0 +1,64 @@
+/* Основной блок — светло-серый, текст — чёрный, как требует задание. */
+* { box-sizing: border-box; }
+body { margin: 0; padding-bottom: 120px; background: #f1f1f1; color: #000; font: 16px/1.5 Arial, sans-serif; }
+.site-header { padding: 32px 24px; background: #79113f; color: #fff8df; }
+.header-content { display: flex; align-items: center; gap: 40px; max-width: 1060px; margin: 0 auto; }
+.university-logo { display: block; width: 240px; height: auto; flex-shrink: 0; }
+.eyebrow { margin: 0 0 8px; font-size: 14px; }
+h1, h2 { font-family: Georgia, 'Times New Roman', serif; line-height: 1.2; }
+h1 { margin: 0 0 12px; font-size: 36px; font-weight: 400; }
+.author { margin: 0; font-size: 14px; }
+main { width: calc(100% - 40px); max-width: 1060px; margin: 28px auto; background: #f1f1f1; color: #000; }
+.panel { margin-bottom: 24px; padding: 28px; background: #f1f1f1; border: 1px solid #ccc; border-radius: 10px; }
+h2 { margin: 0 0 18px; font-size: 26px; }
+.intro { margin: 0 0 18px; }
+.formula-list { margin: 0; padding-left: 22px; }
+.formula-list li { padding: 5px 0; }
+.formula-list span { display: inline-block; margin-left: 24px; }
+.fields { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+label { display: flex; flex-direction: column; gap: 8px; font-size: 14px; font-weight: 600; }
+input, select { width: 100%; min-width: 0; padding: 11px 12px; background: #fff8df; color: #000; border: 1px solid #79113f; border-radius: 6px; font: 16px Arial, sans-serif; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; margin-top: 24px; }
+button { min-height: 46px; padding: 11px 24px; border: 1px solid #79113f; border-radius: 6px; background: #79113f; color: #fff8df; font: 600 16px Arial, sans-serif; cursor: pointer; }
+button:hover { background: #590c2e; }
+a { color: #000; }
+:focus-visible { outline: 3px solid #a43864; outline-offset: 3px; }
+.hint { margin: 18px 0 0; font-size: 14px; }
+.section-heading { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 12px; }
+.result-count { margin: 0 0 18px; font-size: 14px; }
+.value-list { margin: 0; padding-left: 28px; }
+.value-list li { margin: 5px 0; }
+/* В таблице только одинарные чёрные границы толщиной 1 px. */
+.values-table { border-collapse: collapse; width: 100%; }
+.values-table caption { text-align: left; padding-bottom: 12px; }
+.values-table th, .values-table td { border: 1px solid #000; padding: 10px 14px; text-align: right; }
+.values-table th { background: #e2e2e2; }
+/* Блоки располагаются по горизонтали и переносятся на следующую строку. */
+.value-blocks { display: flex; flex-wrap: wrap; gap: 8px; }
+.value-block { border: 2px solid red; padding: 10px 12px; overflow-wrap: anywhere; max-width: 100%; }
+.statistics { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin: 0; }
+.statistics div { min-width: 0; }
+.statistics dt { margin-bottom: 6px; font-size: 14px; }
+.statistics dd { margin: 0; font-size: 22px; font-weight: 600; overflow-wrap: anywhere; }
+.error { border: 1px solid #79113f; padding: 20px; }
+.stop-message { margin: 10px 0 0; }
+/* Фиксированный подвал остаётся у нижнего края при прокрутке. */
+.site-footer { position: fixed; right: 0; bottom: 0; left: 0; z-index: 10; padding: 16px 24px; background: #79113f; color: #fff8df; }
+.site-footer p { max-width: 1060px; margin: 0 auto; }
+@media (max-width: 760px) {
+    .header-content { align-items: flex-start; flex-direction: column; gap: 22px; }
+    .university-logo { width: 210px; }
+    h1 { font-size: 30px; }
+    .fields { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .statistics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 480px) {
+    main { width: calc(100% - 24px); }
+    .site-header { padding: 24px 18px; }
+    .panel { padding: 18px; }
+    .fields { grid-template-columns: 1fr; }
+    .formula-list span { display: block; margin-left: 0; font-size: 14px; }
+    .values-table th, .values-table td { padding: 8px; }
+    .site-footer { padding: 14px 18px; font-size: 14px; }
+    .site-footer span { display: block; }
+}

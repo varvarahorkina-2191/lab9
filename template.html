@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Хоркина Варвара Андреевна — 251-361 — Лабораторная 9 — Вариант 10</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+    <div class="header-content">
+        <img class="university-logo" src="assets/mospolytech-logo-white.svg"
+             width="240" height="60" alt="Московский Политех">
+        <div>
+            <p class="eyebrow">Лабораторная работа № 9 · Вариант 10</p>
+            <h1>Табулирование функции</h1>
+            <p class="author">Хоркина Варвара Андреевна · Группа 251-361</p>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section class="panel" aria-labelledby="formula-heading">
+        <h2 id="formula-heading">Функция варианта 10</h2>
+        <p class="intro">Номер в списке — 30. Формула выбирается по значению аргумента x.</p>
+        <ul class="formula-list">
+            <li><strong>3 / x + x / 3 − 5</strong><span>при x ≤ 10</span></li>
+            <li><strong>(x − 7) · (x / 8)</strong><span>при 10 &lt; x &lt; 20</span></li>
+            <li><strong>3 · x + 2</strong><span>при x ≥ 20</span></li>
+        </ul>
+        <p class="hint">При x = 0 значение — error. Результаты округляются до трёх знаков после точки.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="settings-heading">
+        <h2 id="settings-heading">Параметры вычисления</h2>
+        <form action="index.php" method="get">
+            <div class="fields">
+                <label for="start">Начальное значение x
+                    <input id="start" name="start" type="number" step="any" min="-1000000" max="1000000" value="-10" required>
+                </label>
+                <label for="count">Количество значений
+                    <input id="count" name="count" type="number" min="1" max="10000" value="41" required>
+                </label>
+                <label for="step">Шаг изменения x
+                    <input id="step" name="step" type="number" step="any" min="-1000000" max="1000000" value="1" required>
+                </label>
+                <label for="minimum">Нижняя граница f(x)
+                    <input id="minimum" name="minimum" type="number" step="any" value="-100" required>
+                </label>
+                <label for="maximum">Верхняя граница f(x)
+                    <input id="maximum" name="maximum" type="number" step="any" value="100" required>
+                </label>
+                <label for="type">Способ вывода
+                    <select id="type" name="type">
+                                                <option value="A">A — Простой текст</option>
+                                                <option value="B">B — Маркированный список</option>
+                                                <option value="C">C — Нумерованный список</option>
+                                                <option value="D" selected>D — Таблица</option>
+                                                <option value="E">E — Блоки</option>
+                                            </select>
+                </label>
+                <label for="loop">Вид цикла
+                    <select id="loop" name="loop">
+                                                <option value="for" selected>for — со счётчиком</option>
+                                                <option value="while">while — с предусловием</option>
+                                                <option value="do-while">do…while — с постусловием</option>
+                                            </select>
+                </label>
+            </div>
+            <div class="actions">
+                <button type="submit">Рассчитать</button>
+                <a class="reset-link" href="index.php">Исходные значения</a>
+            </div>
+        </form>
+        <p class="hint">Вычисления прекращаются, если f(x) &lt; нижней границы или f(x) ≥ верхней. Последнее вычисленное значение остаётся в результате.</p>
+    </section>
+
+        <section class="panel" aria-labelledby="results-heading">
+        <div class="section-heading">
+            <h2 id="results-heading">Вычисленные значения</h2>
+            <p class="result-count">Получено строк: 41</p>
+        </div>
+        <table class="values-table"><caption>Аргументы и значения функции</caption><thead><tr><th scope="col">№</th><th scope="col">x</th><th scope="col">f(x)</th></tr></thead><tbody><tr><td>1</td><td>-10</td><td>-8.633</td></tr><tr><td>2</td><td>-9</td><td>-8.333</td></tr><tr><td>3</td><td>-8</td><td>-8.042</td></tr><tr><td>4</td><td>-7</td><td>-7.762</td></tr><tr><td>5</td><td>-6</td><td>-7.500</td></tr><tr><td>6</td><td>-5</td><td>-7.267</td></tr><tr><td>7</td><td>-4</td><td>-7.083</td></tr><tr><td>8</td><td>-3</td><td>-7.000</td></tr><tr><td>9</td><td>-2</td><td>-7.167</td></tr><tr><td>10</td><td>-1</td><td>-8.333</td></tr><tr><td>11</td><td>0</td><td>error</td></tr><tr><td>12</td><td>1</td><td>-1.667</td></tr><tr><td>13</td><td>2</td><td>-2.833</td></tr><tr><td>14</td><td>3</td><td>-3.000</td></tr><tr><td>15</td><td>4</td><td>-2.917</td></tr><tr><td>16</td><td>5</td><td>-2.733</td></tr><tr><td>17</td><td>6</td><td>-2.500</td></tr><tr><td>18</td><td>7</td><td>-2.238</td></tr><tr><td>19</td><td>8</td><td>-1.958</td></tr><tr><td>20</td><td>9</td><td>-1.667</td></tr><tr><td>21</td><td>10</td><td>-1.367</td></tr><tr><td>22</td><td>11</td><td>5.500</td></tr><tr><td>23</td><td>12</td><td>7.500</td></tr><tr><td>24</td><td>13</td><td>9.750</td></tr><tr><td>25</td><td>14</td><td>12.250</td></tr><tr><td>26</td><td>15</td><td>15.000</td></tr><tr><td>27</td><td>16</td><td>18.000</td></tr><tr><td>28</td><td>17</td><td>21.250</td></tr><tr><td>29</td><td>18</td><td>24.750</td></tr><tr><td>30</td><td>19</td><td>28.500</td></tr><tr><td>31</td><td>20</td><td>62.000</td></tr><tr><td>32</td><td>21</td><td>65.000</td></tr><tr><td>33</td><td>22</td><td>68.000</td></tr><tr><td>34</td><td>23</td><td>71.000</td></tr><tr><td>35</td><td>24</td><td>74.000</td></tr><tr><td>36</td><td>25</td><td>77.000</td></tr><tr><td>37</td><td>26</td><td>80.000</td></tr><tr><td>38</td><td>27</td><td>83.000</td></tr><tr><td>39</td><td>28</td><td>86.000</td></tr><tr><td>40</td><td>29</td><td>89.000</td></tr><tr><td>41</td><td>30</td><td>92.000</td></tr></tbody></table>    </section>
+
+        <section class="panel" aria-labelledby="statistics-heading">
+        <h2 id="statistics-heading">Итоговые значения</h2>
+        <dl class="statistics">
+            <div><dt>Минимум</dt><dd>-8.633</dd></div>
+            <div><dt>Максимум</dt><dd>92.000</dd></div>
+            <div><dt>Сумма</dt><dd>889.500</dd></div>
+            <div><dt>Среднее</dt><dd>22.238</dd></div>
+        </dl>
+        <p class="hint">В статистике учтено чисел: 40. Ошибок: 1. Значения error не участвуют в расчёте.</p>
+                <p class="stop-message">Вычислено заданное количество значений.</p>
+            </section>
+    </main>
+
+<footer class="site-footer">
+    <p>Тип вёрстки D — Таблица <span>· Цикл for</span></p>
+</footer>
+</body>
+</html>
